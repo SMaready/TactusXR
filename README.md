@@ -76,4 +76,6 @@ Design rule used throughout: **C++ for mechanism, Blueprint and Data Assets for 
 
 Built by **Stephan Maready** as an independent study (CPSC 499) at California State University, Fullerton, Fall 2026, advised by Dr. Rong Jin.
 
-© 2026 Stephan Maready. All rights reserved.
+## License
+
+Released under the [MIT License](LICENSE). © 2026 Stephan Maready.
