@@ -6,7 +6,7 @@ Built in C++ as an Unreal plugin, with every mechanism exposed to Blueprint. Ope
 
 ![Session export from the demo](Docs/images/json-results-export-example.png)
 
-> **Demo:** a two-room hospital sterile processing simulator built entirely from this toolkit: rinse instruments, load a pass-through washer, run a cycle, then assemble a clean tray. Putting a clean instrument back in the sink re-contaminates it and costs points. *(Demo video: link coming soon.)*
+> **Demo:** a two-room hospital sterile processing simulator built entirely from this toolkit: rinse instruments, load a pass-through washer, run a cycle, then assemble a clean tray. Putting a clean instrument back in the sink re-contaminates it and costs points.
 
 ---
 
