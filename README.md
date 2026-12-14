@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/8d2b35ad-8675-4c9b-84ba-5494368bfef6
 1. In your project, create a `Plugins` folder next to the `.uproject` if it does not exist.
 2. Clone this repo into it as `Tactus`:
    ```
-   git clone https://github.com/<your-username>/TactusXR.git Plugins/Tactus
+   git clone https://github.com/SMaready/TactusXR.git Plugins/Tactus
    ```
 3. Right-click the `.uproject`, choose **Generate Visual Studio project files**, and build the **Development Editor** target.
 4. Open the project and confirm **Tactus XR** is enabled under **Edit > Plugins**.
