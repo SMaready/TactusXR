@@ -1,0 +1,22 @@
+# Unreal build output: regenerated on every build
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Debug symbols and build products
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+Thumbs.db
+.DS_Store

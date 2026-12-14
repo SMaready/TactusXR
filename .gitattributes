@@ -1,0 +1,11 @@
+# Unreal assets are binary: never merge or diff them as text
+*.uasset binary
+*.umap   binary
+
+# Normalize line endings for source and docs
+*.h      text eol=crlf
+*.cpp    text eol=crlf
+*.cs     text eol=crlf
+*.ini    text eol=crlf
+*.uplugin text eol=crlf
+*.md     text
